@@ -1,0 +1,24 @@
+.right  {
+    float: right;
+}
+
+nav a{
+    text-decoration: none;
+    color: brown;
+}
+
+nav    {
+    background-color: rgb(177, 196, 196);
+    margin: 8px;
+}
+
+
+.search {
+    display: flex;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.artikujt img {
+    border-radius: 12px;
+}
