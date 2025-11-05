@@ -22,3 +22,21 @@ nav    {
 .artikujt img {
     border-radius: 12px;
 }
+footer{
+    background-color: aquamarine;
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+footer a{
+    margin: 15px;
+    text-decoration: none;
+    color: brown;
+}
+
+
+aside{
+    float: right;
+    width: 300px;
+    margin-left: 20px;
+}
